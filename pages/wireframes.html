@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>High Fidelity Wireframes | Highland Retreat Cabins</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e8e8e8;
+            padding: 30px;
+            color: #333;
+            line-height: 1.4;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        h1 {
+            text-align: center;
+            color: #d4a574;
+            font-size: 48px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 14px;
+        }
+
+        .key-features {
+            background-color: #fff3e0;
+            padding: 20px;
+            margin-bottom: 40px;
+            border-radius: 4px;
+        }
+
+        .key-features h3 {
+            color: #d4a574;
+            margin-bottom: 12px;
+            font-size: 16px;
+        }
+
+        .key-features ul {
+            margin-left: 20px;
+            color: #555;
+            font-size: 13px;
+        }
+
+        .key-features li {
+            margin-bottom: 8px;
+        }
+
+        .wireframe-page {
+            page-break-after: always;
+            margin-bottom: 80px;
+            border: 3px solid #333;
+            background: white;
+            position: relative;
+        }
+
+        .page-header {
+            background: linear-gradient(to right, #1a4d4f, #2a6d70);
+            color: white;
+            padding: 25px;
+            border-bottom: 3px solid #333;
+        }
+
+        .page-header h2 {
+            font-size: 26px;
+            margin-bottom: 8px;
+            color: white;
+        }
+
+        .page-header p {
+            font-size: 12px;
+            color: #ddd;
+        }
+
+        .wireframe-wrapper {
+            padding: 40px;
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+            gap: 30px;
+        }
+
+        .wireframe-box {
+            background: #fafafa;
+            border: 2px solid #333;
+            padding: 20px;
+        }
+
+        .box-element {
+            background: white;
+            border: 1px dashed #999;
+            padding: 15px;
+            margin-bottom: 12px;
+            text-align: center;
+            font-size: 12px;
+            color: #555;
+            min-height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .box-header-nav {
+            background: linear-gradient(to right, #1a4d4f, #2a6d70);
+            color: white;
+            border: 1px solid #333;
+            padding: 12px;
+            margin-bottom: 12px;
+            font-weight: bold;
+            font-size: 11px;
+        }
+
+        .box-hero {
+            background: linear-gradient(to bottom, #d4c7ba, #c4b5a8);
+            border: 2px solid #333;
+            padding: 45px 20px;
+            margin-bottom: 12px;
+            text-align: center;
+            font-weight: bold;
+            color: #333;
+            font-size: 13px;
+        }
+
+        .box-section {
+            background: #f5f3f0;
+            border: 1px solid #999;
+            padding: 15px;
+            margin-bottom: 12px;
+            font-weight: bold;
+            color: #333;
+            font-size: 12px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+
+        .grid-item {
+            background: white;
+            border: 1px solid #ccc;
+            padding: 15px;
+            text-align: center;
+            font-size: 11px;
+            min-height: 80px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            font-weight: 500;
+        }
+
+        .sidebar {
+            background: #f5f3f0;
+            border: 2px solid #333;
+            padding: 25px;
+            height: fit-content;
+        }
+
+        .sidebar-section {
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .sidebar-section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+
+        .sidebar-title {
+            font-weight: bold;
+            color: #1a4d4f;
+            font-size: 11px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #d4a574;
+            padding-bottom: 5px;
+        }
+
+        .sidebar-item {
+            font-size: 10px;
+            color: #555;
+            margin-bottom: 6px;
+            padding-left: 10px;
+        }
+
+        .notes-section {
+            background: #e8f4f5;
+            padding: 25px;
+            margin-top: 20px;
+            font-size: 11px;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .notes-section h4 {
+            color: #1a4d4f;
+            margin-bottom: 12px;
+            font-size: 12px;
+        }
+
+        .notes-section p {
+            margin-bottom: 8px;
+        }
+
+        .page-label {
+            position: absolute;
+            bottom: 15px;
+            right: 20px;
+            font-weight: bold;
+            font-size: 10px;
+            color: #999;
+        }
+
+        h3 {
+            color: #1a4d4f;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            font-size: 15px;
+            border-bottom: 2px solid #d4a574;
+            padding-bottom: 8px;
+        }
+
+        .color-palette {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin: 25px 0;
+        }
+
+        .color-item {
+            text-align: center;
+        }
+
+        .color-box {
+            width: 100%;
+            height: 60px;
+            border: 2px solid #333;
+            margin-bottom: 8px;
+            border-radius: 4px;
+        }
+
+        .color-name {
+            font-size: 11px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .color-code {
+            font-size: 9px;
+            color: #666;
+            font-family: monospace;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Highland Retreat Cabins</h1>
+        <p class="subtitle">High-Fidelity Wireframes - Complete Design Documentation</p>
+
+        <div class="key-features">
+            <h3>📋 Wireframe Overview</h3>
+            <ul>
+                <li><strong>Three main pages</strong> with complete layout specifications</li>
+                <li><strong>Responsive grid system</strong> with detailed breakpoint behavior</li>
+                <li><strong>Color scheme integrated</strong> throughout all wireframes</li>
+                <li><strong>Component specifications</strong> with sizing and spacing details</li>
+                <li><strong>Layout notes</strong> explaining design logic and structure</li>
+            </ul>
+        </div>
+
+        <!-- HOMEPAGE WIREFRAME -->
+        <div class="wireframe-page">
+            <div class="page-header">
+                <h2>PAGE 1: HOMEPAGE</h2>
+                <p>Main landing page featuring hero section, featured cabins, and testimonials</p>
+            </div>
+
+            <div class="wireframe-wrapper">
+                <div class="wireframe-box">
+                    <div class="box-header-nav">[HEADER] Logo | Home | Facilities | Book Now | Contact</div>
+
+                    <div class="box-hero">
+                        [1] HERO SECTION
+                        Height: 650px | Full Width
+                        "Escape to Nature's Embrace"
+                    </div>
+
+                    <div class="box-section">[2] INTRODUCTION SECTION - Centered Text</div>
+
+                    <div class="box-section">[3] FEATURED CABINS - 3 Grid</div>
+
+                    <div class="grid-3">
+                        <div class="grid-item">Highland Haven | £195/night</div>
+                        <div class="grid-item">Forest Retreat | £275/night</div>
+                        <div class="grid-item">Loch View Lodge | £350/night</div>
+                    </div>
+
+                    <div class="box-section">[4] WHY CHOOSE US - 3 Features</div>
+
+                    <div class="grid-3">
+                        <div class="grid-item">🌱 Eco-Friendly</div>
+                        <div class="grid-item">✨ Luxury Amenities</div>
+                        <div class="grid-item">🏔️ Stunning Views</div>
+                    </div>
+
+                    <div class="box-section">[5] TESTIMONIALS - 3 Reviews</div>
+
+                    <div class="grid-3">
+                        <div class="grid-item">★★★★★ Guest Quote 1</div>
+                        <div class="grid-item">★★★★★ Guest Quote 2</div>
+                        <div class="grid-item">★★★★★ Guest Quote 3</div>
+                    </div>
+
+                    <div class="box-header-nav">[FOOTER] Contact | Links | Social</div>
+
+                    <div class="page-label">v1.0</div>
+                </div>
+
+                <div class="sidebar">
+                    <div class="sidebar-section">
+                        <div class="sidebar-title">Layout Structure</div>
+                        <div class="sidebar-item">Header: Sticky, flex</div>
+                        <div class="sidebar-item">Hero: Full width 650px</div>
+                        <div class="sidebar-item">Sections: Max 1200px</div>
+                        <div class="sidebar-item">Cabins: 3-col grid</div>
+                        <div class="sidebar-item">Features: 3-col grid</div>
+                        <div class="sidebar-item">Testimonials: 3-col</div>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <div class="sidebar-title">Colors Used</div>
+                        <div class="sidebar-item">Primary: #1a4d4f</div>
+                        <div class="sidebar-item">Secondary: #2a6d70</div>
+                        <div class="sidebar-item">Accent: #d4a574</div>
+                        <div class="sidebar-item">Light BG: #f5f3f0</div>
+                        <div class="sidebar-item">Text: #555, #3d3d3d</div>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <div class="sidebar-title">Spacing</div>
+                        <div class="sidebar-item">Section padding: 80px</div>
+                        <div class="sidebar-item">Grid gap: 35px</div>
+                        <div class="sidebar-item">Horizontal padding: 40px</div>
+                        <div class="sidebar-item">Card padding: 30px</div>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <div class="sidebar-title">Responsive Breakpoints</div>
+                        <div class="sidebar-item">Desktop: 1200px+</div>
+                        <div class="sidebar-item">Tablet: 1024px</div>
+                        <div class="sidebar-item">Mobile: 768px & 480px</div>
+                        <div class="sidebar-item">Grid: Flexible auto-fit</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="notes-section">
+                <h4>🎨 Design Notes - Homepage</h4>
+                <p><strong>Hero Section:</strong> Full-width 650px height with gradient overlay (rgba #1a4d4f 30-40%).
+                    Main headline 56px white with -0.5px letter-spacing and 2px text-shadow. Subtitle 22px white. Gold
+                    CTA button (#d4a574) with hover state transitioning to transparent background with gold text.</p>
+                <p><strong>Cabin Cards:</strong> Three-column responsive grid, minimum 330px width. White background
+                    with 1px #d9d5d1 border. Image placeholder 260px height. Card content 30px padding. Price 20px bold
+                    in accent gold. Hover effect: -8px translateY with enhanced box-shadow. Rounded corners 8px.</p>
+                <p><strong>Feature Boxes:</strong> Three-column grid with auto-fit. White background with 1px border.
+                    Centered text 22px heading. Icon 48px. Hover: -3px translateY with shadow and accent-light border.
+                    Padding 35px.</p>
+                <p><strong>Testimonial Cards:</strong> Three-column grid. White background with 1px border. Left border
+                    4px gold accent. 5-star rating in gold. Italic quoted text 15px. Author name 14px bold in primary
+                    color. Hover: -4px translateY.</p>
+            </div>
+        </div>
+
+        <!-- FACILITIES WIREFRAME -->
+        <div class="wireframe-page">
+            <div class="page-header">
+                <h2>PAGE 2: FACILITIES & AMENITIES</h2>
+                <p>Detailed features, services, and sustainability information</p>
+            </div>
+
+            <div class="wireframe-wrapper">
+                <div class="wireframe-box">
+                    <div class="box-header-nav">[HEADER] Logo | Home | Facilities (Active) | Book Now | Contact</div>
+
+                    <div class="box-section" style="padding: 25px; text-align: center; font-weight: bold;">
+                        [1] PAGE BANNER - "Premium Facilities & Amenities"
+                    </div>
+
+                    <div class="box-section">[2] INTRODUCTION SECTION - Centered Text</div>
+
+                    <div class="box-section" style="font-weight: bold;">[3] FACILITY ITEMS - Alternating 2-Column Layout
+                    </div>
+
+                    <div class="grid-2">
+                        <div class="grid-item">[3.1] IMAGE 350px</div>
+                        <div class="grid-item">[3.1.2] Interior Features + Bullet List</div>
+                    </div>
+
+                    <div class="grid-2">
+                        <div class="grid-item">[3.2.1] Outdoor Spaces + Bullet List</div>
+                        <div class="grid-item">[3.2] IMAGE 350px</div>
+                    </div>
+
+                    <div class="grid-2">
+                        <div class="grid-item">[3.3] IMAGE 350px</div>
+                        <div class="grid-item">[3.3.2] Sustainability + Bullet List</div>
+                    </div>
+
+                    <div class="box-section" style="font-weight: bold;">[4] ADDITIONAL SERVICES - 6 Cards</div>
+
+                    <div class="grid-3">
+                        <div class="grid-item">Welcome Hamper | Complimentary</div>
+                        <div class="grid-item">Private Chef | £150</div>
+                        <div class="grid-item">Couples Massage | £200</div>
+                    </div>
+
+                    <div class="grid-3">
+                        <div class="grid-item">Wildlife Hike | £75</div>
+                        <div class="grid-item">Photography | £120</div>
+                        <div class="grid-item">Whisky Tasting | £85</div>
+                    </div>
+
+                    <div class="box-header-nav">[FOOTER]</div>
+
+                    <div class="page-label">v1.0</div>
+                </div>
+
+                <div class="sidebar">
+                    <div class="sidebar-section">
+                        <div class="sidebar-title">Layout Structure</div>
+                        <div class="sidebar-item">Banner: 250px height</div>
+                        <div class="sidebar-item">Facilities: 2-col grid</div>
+                        <div class="sidebar-item">Gap: 60px horizontal</div>
+                        <div class="sidebar-item">Alternating layout</div>
+                        <div class="sidebar-item">Services: 3-col grid</div>
+                        <div class="sidebar-item">Max-width: 1200px</div>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <div class="sidebar-title">Colors</div>
+                        <div class="sidebar-item">Primary: #1a4d4f</div>
+                        <div class="sidebar-item">Secondary: #2a6d70</div>
+                        <div class="sidebar-item">Accent: #d4a574</div>
+                        <div class="sidebar-item">Bullets: Gold arrow</div>
+                        <div class="sidebar-item">Background: Light</div>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <div class="sidebar-title">Components</div>
+                        <div class="sidebar-item">Facility image: 350px</div>
+                        <div class="sidebar-item">Bullet point style</div>
+                        <div class="sidebar-item">Service cards hover</div>
+                        <div class="sidebar-item">Border radius: 8px</div>
+                        <div class="sidebar-item">Padding: 35px</div>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <div class="sidebar-title">Responsive</div>
+                        <div class="sidebar-item">1024px: 1-col</div>
+                        <div class="sidebar-item">768px: Services 2col</div>
+                        <div class="sidebar-item">480px: All 1col</div>
+                        <div class="sidebar-item">Flexible padding</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="notes-section">
+                <h4>🎨 Design Notes - Facilities</h4>
+                <p><strong>Page Banner:</strong> 250px height with gradient overlay (rgba #1a4d4f 50-30%), centered
+                    white heading 48px, breadcrumb navigation 14px light color. Border-bottom 1px #d9d5d1.</p>
+                <p><strong>Facility Items:</strong> Two-column grid 50/50 split. Gap 60px horizontal, padding 40px.
+                    White background with 1px border. Left border 5px accent green #4a8c8f. Alternates using
+                    direction:rtl property. Image 350px height. Headings 32px primary dark color. Bullet points custom
+                    arrow (▸) in gold #d4a574, padding-left 28px, margin-bottom 14px.</p>
+                <p><strong>Service Cards:</strong> Three-column responsive grid (minmax 320px). Gap 30px. White
+                    background 1px border #d9d5d1. Padding 35px. Heading 18px primary dark. Price bold 15px gold. Hover:
+                    -4px translateY with shadow, border-color becomes accent-light #e8c9a0. Rounded 8px.</p>
+            </div>
+        </div>
+
+        <!-- BOOKING WIREFRAME -->
+        <div class="wireframe-page">
+            <div class="page-header">
+                <h2>PAGE 3: BOOKING & RESERVATION</h2>
+                <p>Complete booking system with cabin selection, form, and summary sidebar</p>
+            </div>
+
+            <div class="wireframe-wrapper">
+                <div class="wireframe-box">
+                    <div class="box-header-nav">[HEADER] Logo | Home | Facilities | Book Now (Active) | Contact</div>
+
+                    <div class="box-section" style="padding: 25px; text-align: center; font-weight: bold;">
+                        [1] PAGE BANNER - "Book Your Highland Escape"
+                    </div>
+
+                    <div class="box-section" style="font-weight: bold;">[2] BOOKING CONTAINER - 1fr 2fr Layout</div>
+
+                    <div class="grid-2">
+                        <div class="grid-item" style="min-height: 200px;">
+                            [2.1] CABIN SELECTOR
+                            ☐ Highland Haven
+                            ☐ Forest Retreat
+                            ☐ Loch View Lodge
+                        </div>
+
+                        <div class="grid-item" style="min-height: 200px; text-align: left; padding: 20px;">
+                            [2.2] BOOKING FORM
+                            Check-In | Check-Out
+                            Guests | Children
+                            Name | Email | Phone
+                            Services Checkboxes
+                            Special Requests
+                        </div>
+                    </div>
+
+                    <div class="box-section"
+                        style="background: #d4a574; color: white; font-weight: bold; text-align: center; padding: 15px;">
+                        [SUBMIT] Proceed to Payment</div>
+
+                    <div class="box-section" style="font-weight: bold;">[3] FAQ SECTION - 6 Items Grid</div>
+
+                    <div class="grid-3">
+                        <div class="grid-item">Cancellation Policy</div>
+                        <div class="grid-item">Breakfast Included?</div>
+                        <div class="grid-item">Pets Allowed?</div>
+                    </div>
+
+                    <div class="grid-3">
+                        <div class="grid-item">Minimum Stay</div>
+                        <div class="grid-item">WiFi Available?</div>
+                        <div class="grid-item">Payment Methods</div>
+                    </div>
+
+                    <div class="box-header-nav">[FOOTER]</div>
+
+                    <div class="page-label">v1.0</div>
+                </div>
+
+                <div class="sidebar">
+                    <div class="sidebar-section">
+                        <div class="sidebar-title">Layout Grid</div>
+                        <div class="sidebar-item">Container: 1fr 2fr</div>
+                        <div class="sidebar-item">Gap: 50px</div>
+                        <div class="sidebar-item">Max-width: 1200px</div>
+                        <div class="sidebar-item">Padding: 60px 40px</div>
+                        <div class="sidebar-item">Responsive: 1024px→1col</div>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <div class="sidebar-title">Colors</div>
+                        <div class="sidebar-item">Primary: #1a4d4f</div>
+                        <div class="sidebar-item">Selector BG: #f5f3f0</div>
+                        <div class="sidebar-item">Form BG: White</div>
+                        <div class="sidebar-item">Button: #d4a574</div>
+                        <div class="sidebar-item">Accents: Gold hover</div>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <div class="sidebar-title">Components</div>
+                        <div class="sidebar-item">Cabin selector: 35px pad</div>
+                        <div class="sidebar-item">Form inputs: 12px 14px</div>
+                        <div class="sidebar-item">Focus: Gold border</div>
+                        <div class="sidebar-item">Summary: Sticky top</div>
+                        <div class="sidebar-item">FAQ: 3-col grid</div>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <div class="sidebar-title">Responsive</div>
+                        <div class="sidebar-item">1200px: 2-col</div>
+                        <div class="sidebar-item">1024px: 1-col</div>
+                        <div class="sidebar-item">768px: Stacked</div>
+                        <div class="sidebar-item">480px: Compact</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="notes-section">
+                <h4>🎨 Design Notes - Booking</h4>
+                <p><strong>Page Banner:</strong> Gradient background #1a4d4f to #2a6d70 with overlay, centered white
+                    heading 48px, subheading 18px light color, padding 70px 40px.</p>
+                <p><strong>Booking Container:</strong> Two-column grid (1fr 2fr) at desktop. Gap 50px. Max-width 1200px.
+                    Responsive: 1024px becomes single column. Left column (Cabin Selector): Background #f5f3f0, border
+                    1px #d9d5d1, padding 35px, radio buttons with labels, checked state highlights with gold border.
+                    Right column (Form): White background, padding 35px, sectioned with h5 headings uppercase.</p>
+                <p><strong>Form Elements:</strong> Input fields 100% width, padding 12px 14px, border 1px #d9d5d1,
+                    rounded 2px. Focus state: gold border #d4a574 + light background #fffaf8. Labels 14px font-weight
+                    500 primary dark color. Checkboxes accent-color gold.</p>
+                <p><strong>Booking Summary Sidebar:</strong> Sticky position top 100px. Background #f5f3f0, 1px border
+                    #d9d5d1, left border 4px gold. Padding 30px. Width 350px fit-content. Updates dynamically as form
+                    changes. Total price 18px bold primary dark.</p>
+                <p><strong>FAQ Section:</strong> Three-column grid (minmax 330px). Gap 30px. White cards 1px border
+                    #d9d5d1. Padding 30px. Heading 16px primary color. Description 14px #666. Hover: -2px translateY
+                    with shadow, border-color becomes accent-light. Rounded 8px.</p>
+            </div>
+        </div>
+
+        <!-- COLOR SCHEME SECTION -->
+        <h3>🎨 Complete Color Scheme</h3>
+
+        <div class="color-palette">
+            <div class="color-item">
+                <div class="color-box" style="background: #1a4d4f;"></div>
+                <div class="color-name">Primary Dark</div>
+                <div class="color-code">#1a4d4f</div>
+            </div>
+            <div class="color-item">
+                <div class="color-box" style="background: #2a6d70;"></div>
+                <div class="color-name">Primary</div>
+                <div class="color-code">#2a6d70</div>
+            </div>
+            <div class="color-item">
+                <div class="color-box" style="background: #4a8c8f;"></div>
+                <div class="color-name">Secondary</div>
+                <div class="color-code">#4a8c8f</div>
+            </div>
+            <div class="color-item">
+                <div class="color-box" style="background: #d4a574;"></div>
+                <div class="color-name">Accent Gold</div>
+                <div class="color-code">#d4a574</div>
+            </div>
+            <div class="color-item">
+                <div class="color-box" style="background: #e8c9a0;"></div>
+                <div class="color-name">Accent Light</div>
+                <div class="color-code">#e8c9a0</div>
+            </div>
+            <div class="color-item">
+                <div class="color-box" style="background: #f5f3f0;"></div>
+                <div class="color-name">Neutral Light</div>
+                <div class="color-code">#f5f3f0</div>
+            </div>
+            <div class="color-item">
+                <div class="color-box" style="background: #3d3d3d;"></div>
+                <div class="color-name">Neutral Dark</div>
+                <div class="color-code">#3d3d3d</div>
+            </div>
+            <div class="color-item">
+                <div class="color-box" style="background: #d9d5d1;"></div>
+                <div class="color-name">Border Color</div>
+                <div class="color-code">#d9d5d1</div>
+            </div>
+        </div>
+
+        <div class="notes-section" style="margin-top: 40px;">
+            <h4>📐 Layout & Spacing System</h4>
+            <p><strong>Container Width:</strong> Maximum 1200px, centered with auto margins. Horizontal padding 40px
+                (desktop), 30px (tablet), 20px (mobile), 15px (small mobile).</p>
+            <p><strong>Section Spacing:</strong> Vertical padding 80px (desktop), 50px (tablet), 40px (mobile), 30px
+                (small mobile). Top and bottom margins align sections.</p>
+            <p><strong>Grid System:</strong> CSS Grid with auto-fit and minmax values. Cabin cards: minmax(330px, 1fr).
+                Services/Features: minmax(260-320px, 1fr). Gap spacing 30-50px depending on component.</p>
+            <p><strong>Component Padding:</strong> Cards 30-35px internal padding. Forms 35px padding sections. List
+                items 28px left padding with bullet points.</p>
+            <p><strong>Border & Shadow:</strong> 1px subtle borders #d9d5d1 for cards. Box-shadow 0 2px 8px
+                rgba(0,0,0,0.05) for header. Hover shadows 0 15px 40px rgba(26, 77, 79, 0.1) for elevated effect.</p>
+        </div>
+
+        <div class="notes-section">
+            <h4>💫 Interactive States & Effects</h4>
+            <p><strong>Button Hover:</strong> CTA buttons (#d4a574 background) transition to transparent background with
+                gold text and gold border on hover. Smooth 0.3s ease transition. Submit buttons follow same pattern.</p>
+            <p><strong>Card Hover Effects:</strong> Cabin cards -8px translateY with enhanced shadow. Feature boxes -3px
+                translateY. Service cards -4px translateY. Testimonial cards -4px translateY. All use box-shadow 0 15px
+                40px rgba(26, 77, 79, 0.1).</p>
+            <p><strong>Navigation Links:</strong> Underline appears on hover with gold color. Width animates from 0 to
+                100% over 0.4s ease. Active page link underline stays visible.</p>
+            <p><strong>Form Inputs:</strong> Focus state adds gold border (#d4a574) and light background (#fffaf8).
+                Outline removed for clean design. All transitions 0.3s ease. Accent-color applied to checkboxes and
+                radio buttons.</p>
+            <p><strong>Cabin Option Selection:</strong> Checked state adds gold border to label container with light
+                background #faf8f5. Smooth transition 0.3s ease.</p>
+        </div>
+
+        <div class="notes-section">
+            <h4>📱 Responsive Behavior</h4>
+            <p><strong>1200px (Desktop):</strong> Full layout with all spacing at maximum. 3-column grids for
+                cabins/features/testimonials. 2-column booking layout (selector left, form right). Sticky sidebar for
+                booking summary.</p>
+            <p><strong>1024px (Tablet Landscape):</strong> Booking container converts to single column. Cabin selector
+                on order-2, form on order-1 via flex. Padding reduces to 30px. Feature grid becomes 2-column. FAQ grid
+                shows 2 columns.</p>
+            <p><strong>768px (Tablet Portrait):</strong> All grids convert to 1-2 columns. Padding 20px. Header flexes
+                vertically. Navigation stacks with 15px gap. Booking summary becomes static (position static). Services
+                grid 2-column. Facility items single column with image full width.</p>
+            <p><strong>480px (Mobile):</strong> All grids single column. Padding 15px. Hero height 500px. Typography
+                sizes reduce (h2: 28px, h3: 20px). Form inputs full width. Service cards compact 25px padding. Footer
+                becomes single column grid.</p>
+        </div>
+
+    </div>
+</body>
+
+</html>
